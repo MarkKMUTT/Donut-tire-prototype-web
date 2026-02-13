@@ -1,0 +1,8 @@
+
+{
+  "name": "Donut tire - Premium Tire E-Commerce",
+  "description": "The ultimate tire shopping experience with blue & orange theme, featuring a virtual fitting room and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
